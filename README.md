@@ -2,7 +2,7 @@
 
 [![make.fun · u-bryanphan-funniest-one-line-world-prediction-for-183889e0](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
 
-My entry for the make.fun bounty **Meetings About Meetings** (u-bryanphan-funniest-one-line-world-prediction-for-183889e0), deadline 2026-12-26 16:40 Asia/Shanghai, $2.01 pool, 10 places paid.
+This repository holds my entry for the make.fun bounty **Meetings About Meetings** (u-bryanphan-funniest-one-line-world-prediction-for-183889e0), deadline 2026-12-26 16:40 Asia/Shanghai, $2.01 pool, 10 places paid.
 
 > By 2030 your fridge will order groceries, your car will apologize for traffic, and you will still say 'let's circle back' in meetings about meetings.
 
