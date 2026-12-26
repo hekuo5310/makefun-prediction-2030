@@ -1,5 +1,5 @@
 // Meetings About Meetings — entry for u-bryanphan-funniest-one-line-world-prediction-for-183889e0.
-// By 2030 everything is smart except, apparently, meeting culture.
+// By 2030 everything will be smart except, apparently, meeting culture.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
